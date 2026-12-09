@@ -1,18 +1,19 @@
 {
-  "name": "smolagents",
-  "version": "1.0.0",
-  "title": "مكتبة smolagents للغة APL",
-  "description": "الوكلاء البسطاء. كلمات عربية للغة APL تلف حزمة smolagents.",
-  "entry": "smolagents_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "smolagents"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "smolagents"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-smolagents"
+ "name": "smolagents",
+ "version": "1.0.0",
+ "title": "مكتبة smolagents للغة APL",
+ "description": "الوكلاء البسطاء. كلمات عربية للغة APL تلف حزمة smolagents.",
+ "entry": "smolagents_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "smolagents"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "smolagents"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-smolagents",
+ "package": "smolagents"
 }
